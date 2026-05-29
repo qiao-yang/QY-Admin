@@ -1,0 +1,85 @@
+* {
+	box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+	min-height: 100%;
+}
+
+html {
+	transition: background-color 0.25s ease;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-body);
+	background: var(--bg);
+	color: var(--text);
+	-webkit-font-smoothing: antialiased;
+	transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading);
+}
+
+.app-shell {
+	min-height: 100vh;
+}
+
+/* Element Plus 主题桥接 */
+.el-button--primary {
+	--el-button-bg-color: var(--el-color-primary, var(--primary));
+	--el-button-border-color: var(--el-color-primary, var(--primary));
+	--el-button-hover-bg-color: var(--primary-hover);
+	--el-button-hover-border-color: var(--primary-hover);
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-radio__input.is-checked .el-radio__inner {
+	background-color: var(--primary);
+	border-color: var(--primary);
+}
+
+.el-switch.is-checked .el-switch__core {
+	background-color: var(--primary);
+	border-color: var(--primary);
+}
+
+.el-tabs__active-bar {
+	background-color: var(--primary);
+}
+
+.el-menu-item.is-active {
+	color: var(--primary) !important;
+}
+
+html.dark {
+	color-scheme: dark;
+}
+
+html.dark .el-card,
+html.dark .el-table,
+html.dark .el-tabs {
+	--el-bg-color: var(--surface);
+	--el-fill-color-blank: var(--surface);
+	--el-border-color: var(--border);
+	--el-text-color-primary: var(--text);
+	--el-text-color-regular: var(--text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+	}
+}

@@ -1,0 +1,1 @@
+import{an as t,X as a}from"./_plugin-vue_export-helper.f9174066.js";function n(){if(!arguments.length)return[];var r=arguments[0];return t(r)?r:[r]}const i=r=>a?window.requestAnimationFrame(r):setTimeout(r,16),s=r=>a?window.cancelAnimationFrame(r):clearTimeout(r);export{s as a,n as c,i as r};

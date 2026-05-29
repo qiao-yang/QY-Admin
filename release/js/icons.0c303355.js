@@ -1,0 +1,1 @@
+import{M as e,b as a,L as s,G as d,I as r,N as u,g as l}from"./_plugin-vue_export-helper.f9174066.js";const o={House:e,User:a,TrendCharts:s,UploadFilled:d,Document:r,Setting:u,Grid:l};function _(t){return o[t]||e}export{_ as r};

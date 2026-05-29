@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+	<head>
+		<meta charset="UTF-8">
+		<link rel="icon" href="/favicon.ico">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>WorkHub · 协作工作台</title>
+		<script>
+		try {
+			var p = JSON.parse(localStorage.getItem('workhub-theme-prefs') || '{}');
+			if (p.mode === 'dark') document.documentElement.classList.add('dark');
+			if (p.mode) document.documentElement.setAttribute('data-theme', p.mode);
+			if (p.color) document.documentElement.setAttribute('data-color', p.color);
+		} catch (e) { }
+	</script>
+		<style>
+		.loader,
+		.loader::before,
+		.loader::after {
+			width: 2.5em;
+			height: 2.5em;
+			border-radius: 50%;
+			animation: load-animation 1.8s infinite ease-in-out;
+			animation-fill-mode: both;
+		}
+
+		.loader {
+			position: fixed;
+			top: 0;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			margin: auto;
+			font-size: 10px;
+			color: #0a3491;
+			text-indent: -9999em;
+			transform: translateZ(0);
+			transform: translate(-50%, 0);
+			animation-delay: -0.16s;
+		}
+
+		.loader::before,
+		.loader::after {
+			position: absolute;
+			top: 0;
+			content: "";
+		}
+
+		.loader::before {
+			left: -3.5em;
+			animation-delay: -0.32s;
+		}
+
+		.loader::after {
+			left: 3.5em;
+		}
+
+		@keyframes load-animation {
+
+			0%,
+			80%,
+			100% {
+				box-shadow: 0 2.5em 0 -1.3em;
+			}
+
+			40% {
+				box-shadow: 0 2.5em 0 0;
+			}
+		}
+	</style>
+	</head>
+
+	<body>
+		<div id="app">
+			<div class="loader"></div>
+		</div>
+		<script type="module" src="./main.js"></script>
+	</body>
+
+</html>
